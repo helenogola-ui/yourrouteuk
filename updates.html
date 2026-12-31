@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="Dated summaries of UK and Scottish immigration rule changes, consultations and parliamentary briefings, each linked to the primary document.">
+<link rel="canonical" href="https://yourrouteuk.com/updates.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Your Route UK">
+<meta property="og:title" content="Route UK Updates">
+<meta property="og:description" content="Dated summaries of UK and Scottish immigration rule changes, consultations and parliamentary briefings, each linked to the primary document.">
+<meta property="og:url" content="https://yourrouteuk.com/updates.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232a4fb7'/%3E%3Cpath d='M16 6l7 10-7 10-7-10z' fill='white'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <style>
+      :root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+      body{margin:0;font:14px system-ui,-apple-system,"Segoe UI",sans-serif}
+      img{max-width:100%}
+      [hidden]{display:none!important}
+    </style>
+<title>Route UK Updates</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap">
+
+<style>
+/* Layout: a dated spine of entries, each one headline + neutral summary + who it affects + the primary source. Filter rail at the top. */
+:root{
+  --bg:#f6f8fb;
+  --surface:#ffffff;
+  --ink:#141d33;
+  --muted:#475066;
+  --line:#dce2ec;
+  --accent:#1f3d96;
+  --accent-weak:#eaeffb;
+  --deep:#141d33;
+  --deep-ink:#f2f5fc;
+  --live:#1f6b4a;      /* in force */
+  --live-bg:#e4f2ea;
+  --soon:#8a5a10;      /* coming into force */
+  --soon-bg:#fbf0dc;
+  --open:#2a4fb7;      /* consultation / undecided */
+  --open-bg:#eaeffb;
+  --data:#55607a;      /* statistics */
+  --data-bg:#eceff5;
+  --scot:#5b3a8a;      /* scotland-specific */
+  --scot-bg:#efe9f8;
+  --font-display:"Newsreader",Georgia,"Times New Roman",serif;
+  --font-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0d1220;--surface:#161e30;--ink:#e9edf6;--muted:#b2bdd2;--line:#26314a;
+    --accent:#9dbaff;--accent-weak:#1a2440;--deep:#1a2340;--deep-ink:#eef2fb;
+    --live:#7fd3a9;--live-bg:#15301f;
+    --soon:#e8b667;--soon-bg:#33240d;
+    --open:#93b2ff;--open-bg:#1a2440;
+    --data:#aab4c9;--data-bg:#1e2639;
+    --scot:#c3a8e8;--scot-bg:#241a38;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0d1220;--surface:#161e30;--ink:#e9edf6;--muted:#b2bdd2;--line:#26314a;
+  --accent:#9dbaff;--accent-weak:#1a2440;--deep:#1a2340;--deep-ink:#eef2fb;
+  --live:#7fd3a9;--live-bg:#15301f;
+  --soon:#e8b667;--soon-bg:#33240d;
+  --open:#93b2ff;--open-bg:#1a2440;
+  --data:#aab4c9;--data-bg:#1e2639;
+  --scot:#c3a8e8;--scot-bg:#241a38;
+  color-scheme:dark;
+}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:20;background:var(--surface)}
+.wrap{max-width:780px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:var(--accent)}
+h1,h2,h3{font-family:var(--font-display);font-weight:600;text-wrap:balance;margin:0}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+
+header.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:15;background:var(--surface);border-bottom:1px solid var(--line)}
+.bar .wrap{padding-block:10px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;min-width:0}
+.brand strong{font-family:var(--font-display);font-size:19px;font-weight:600;letter-spacing:-.01em}
+.brand span{font-family:var(--font-mono);font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.back{font-size:13px;text-decoration:none;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:4px 11px;white-space:nowrap}
+.back:hover{color:var(--accent);border-color:var(--accent)}
+
+.hero{padding-block:34px 24px}
+.hero h1{font-size:clamp(27px,5.6vw,40px);line-height:1.13;letter-spacing:-.015em;max-width:17ch}
+.hero p{max-width:62ch;color:var(--muted);font-size:17px;margin:14px 0 0}
+
+.rules{background:var(--deep);color:var(--deep-ink)}
+.rules .wrap{padding-block:24px}
+.rules h2{font-size:18px;margin-bottom:10px}
+.rules ul{margin:0;padding-left:19px;display:grid;gap:7px}
+.rules li{font-size:14.5px;color:#c3cce2}
+.rules li b{color:#fff;font-weight:600}
+
+.filters{padding-block:24px 0;display:grid;gap:14px}
+.filters .lbl{font-family:var(--font-mono);font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.fil{display:flex;gap:6px;flex-wrap:wrap}
+.fil button{font:inherit;font-size:13px;cursor:pointer;background:var(--surface);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:5px 12px}
+.fil button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+
+.feed{display:grid;gap:14px;padding-block:20px 0}
+.entry{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:17px 18px;min-width:0}
+.meta{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:9px}
+.date{font-family:var(--font-mono);font-size:12px;letter-spacing:.04em;color:var(--muted);font-variant-numeric:tabular-nums}
+.pill{font-family:var(--font-mono);font-size:10px;letter-spacing:.07em;text-transform:uppercase;border-radius:4px;padding:3px 7px}
+.pill.live{color:var(--live);background:var(--live-bg)}
+.pill.soon{color:var(--soon);background:var(--soon-bg)}
+.pill.open{color:var(--open);background:var(--open-bg)}
+.pill.data{color:var(--data);background:var(--data-bg)}
+.pill.scot{color:var(--scot);background:var(--scot-bg)}
+.entry h3{font-size:19px;line-height:1.3;letter-spacing:-.01em}
+.entry .sum{font-size:15px;color:var(--muted);margin:8px 0 0}
+.entry .sum ul{margin:8px 0 0;padding-left:18px;display:grid;gap:5px}
+.affects{margin-top:12px;padding-top:11px;border-top:1px solid var(--line);font-size:14px}
+.affects b{font-family:var(--font-mono);font-size:10px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:3px;font-weight:500}
+.affects span{color:var(--ink)}
+.src{margin-top:12px;font-size:14px}
+.src a{text-decoration:none;font-weight:500}
+.src a:hover{text-decoration:underline}
+.src .pre{font-family:var(--font-mono);font-size:10px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:3px}
+
+.empty{color:var(--muted);font-size:15px;padding:18px 0}
+
+.watch{padding-block:34px 0}
+.watch h2{font-size:22px;letter-spacing:-.01em}
+.watch > p{color:var(--muted);font-size:15px;margin:6px 0 16px;max-width:64ch}
+.srcs{display:grid;gap:9px}
+.srcs a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:9px;padding:13px 14px;text-decoration:none;color:inherit}
+.srcs a:hover{border-color:var(--accent)}
+.srcs .n{font-weight:600;font-size:15.5px;color:var(--ink)}
+.srcs .d{font-size:14px;color:var(--muted);margin-top:4px}
+
+footer{border-top:1px solid var(--line);margin-top:42px;background:var(--surface)}
+footer .wrap{padding-block:26px 34px}
+footer h2{font-size:17px;margin-bottom:8px}
+footer p{font-size:14px;color:var(--muted);max-width:66ch;margin:0 0 10px}
+.stamp{font-family:var(--font-mono);font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-top:16px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.contact{background:var(--accent-weak);border-left:3px solid var(--accent);border-radius:7px;padding:12px 14px;margin:0 0 10px;font-size:14px;color:var(--muted);max-width:66ch}
+.contact strong{color:var(--ink);font-weight:600}
+.contact a{font-weight:500}
+.privacy{font-size:12.5px;color:var(--muted);max-width:66ch;margin:0 0 10px}
+.srcs a:hover .n,.srcs a:focus-visible .n{color:var(--accent)}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="wrap">
+    <div class="brand">
+      <strong>Route UK Updates</strong>
+      <span>What changed, and where it says so</span>
+    </div>
+    <a class="back" href="index.html">← All links</a>
+    <a class="back" href="scotland.html">Scotland</a>
+  </div>
+</header>
+
+<div class="wrap hero">
+  <h1>Rule changes, summarised from the source.</h1>
+  <p>When the Home Office lays a statement of changes, or the House of Commons Library publishes a briefing, the facts are public — but they arrive as long documents written for officials. Each entry below says what changed, when it takes effect, and who it applies to, then sends you to the original.</p>
+</div>
+
+<div class="rules">
+  <div class="wrap">
+    <h2>How entries are written</h2>
+    <ul>
+      <li><b>Only published sources.</b> Government documents, parliamentary papers and Library briefings. Nothing from social media, forums or unnamed contacts.</li>
+      <li><b>Description, not advice.</b> An entry says what a document says. It does not tell you what to do, or predict what will happen to your case.</li>
+      <li><b>No opinion.</b> Entries do not argue that a change is good or bad, fair or unfair. Where a change is contested, the entry records that it is contested and links to the dispute.</li>
+      <li><b>Every entry links to the primary document.</b> If an entry and the source disagree, the source is right.</li>
+      <li><b>Corrections stay visible.</b> Errors are fixed and marked, not quietly deleted.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="wrap filters">
+  <div>
+    <div class="lbl">Status</div>
+    <div class="fil" role="group" aria-label="Filter entries by status">
+      <button type="button" data-s="all" aria-pressed="true">All</button>
+      <button type="button" data-s="live" aria-pressed="false">In force</button>
+      <button type="button" data-s="soon" aria-pressed="false">Coming into force</button>
+      <button type="button" data-s="open" aria-pressed="false">Not yet decided</button>
+      <button type="button" data-s="data" aria-pressed="false">Statistics</button>
+    </div>
+  </div>
+  <div>
+    <div class="lbl">Where it applies</div>
+    <div class="fil" role="group" aria-label="Filter entries by where they apply">
+      <button type="button" data-r="all" aria-pressed="true">Everywhere</button>
+      <button type="button" data-r="uk" aria-pressed="false">UK-wide</button>
+      <button type="button" data-r="scotland" aria-pressed="false">Scotland only</button>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="feed" id="feed">
+
+    <article class="entry" data-status="soon">
+      <div class="meta"><span class="date">Takes effect 9 December 2026</span><span class="pill soon">Coming into force</span></div>
+      <h3>EU Settlement Scheme: the biometric residence permit option for applying is removed</h3>
+      <p class="sum">Part of the September statement of changes. From this date the BRP route into an EUSS application is no longer available, alongside wider EUSS changes made earlier in the same statement.</p>
+      <div class="affects"><b>Who this affects</b><span>People applying to the EU Settlement Scheme who were relying on a biometric residence permit to do so.</span></div>
+      <p class="src"><span class="pre">Primary source</span><a href="https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-584-3-september-2026-accessible">Explanatory memorandum to HC 584 — GOV.UK</a></p>
+    </article>
+
+    <article class="entry" data-status="soon">
+      <div class="meta"><span class="date">Takes effect 30 November 2026</span><span class="pill soon">Coming into force</span></div>
+      <h3>Student maintenance requirement rises for the 2026/27 academic year</h3>
+      <p class="sum">The amount of money a Student visa applicant must show is being increased for the 2026/27 year. The figures themselves are set out in the statement of changes and on the Student visa pages.</p>
+      <div class="affects"><b>Who this affects</b><span>Anyone applying on the Student or Child Student route, and university teams advising them.</span></div>
+      <p class="src"><span class="pre">Primary source</span><a href="https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-584-3-september-2026-accessible">Explanatory memorandum to HC 584 — GOV.UK</a></p>
+    </article>
+
+    <article class="entry" data-status="soon">
+      <div class="meta"><span class="date">Takes effect 29 October 2026</span><span class="pill soon">Coming into force</span></div>
+      <h3>Minister of Religion and Religious Worker routes are adjusted</h3>
+      <p class="sum">Changes covering members of religious orders and the financial requirements that apply to these routes.</p>
+      <div class="affects"><b>Who this affects</b><span>Applicants on the Minister of Religion and Religious Worker routes, and the organisations sponsoring them.</span></div>
+      <p class="src"><span class="pre">Primary source</span><a href="https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-584-3-september-2026-accessible">Explanatory memorandum to HC 584 — GOV.UK</a></p>
+    </article>
+
+    <article class="entry" data-status="live">
+      <div class="meta"><span class="date">In force since 8 October 2026</span><span class="pill live">In force</span></div>
+      <h3>Most of the September statement of changes is now law</h3>
+      <p class="sum">HC 584 was laid before Parliament on 3 September 2026 and the bulk of it took effect on 8 October. The changes most likely to affect individuals:</p>
+      <div class="sum">
+        <ul>
+          <li>Skilled Workers confirmed by a Home Office Competent Authority as victims of modern slavery may work for any employer for the remainder of their permission, not only their sponsor.</li>
+          <li>Adult child dependants whose relationship with their sponsor broke down because of domestic abuse can now apply under the Victims of Domestic Abuse provisions.</li>
+          <li>Families in the Family Returns Process can make human rights and private or family life claims directly to Home Office staff, without a fee or a specified form.</li>
+          <li>Hong Kong BN(O) dependent children no longer need to complete a five-year continuous residence period before settling.</li>
+          <li>Pre-settled status can be retained in some cases, including for certain children and their carers, following a Court of Appeal ruling. The EUSS travel permit route and the EUSS administrative review route are removed.</li>
+          <li>A new suitability ground allows refusal where a person previously acted to frustrate immigration control, for example by failing to report or absconding. This applies to applicants in the UK and overseas.</li>
+          <li>Erasmus+ participation is widened across the Visitor, Student, Child Student and Government Authorised Exchange routes.</li>
+        </ul>
+      </div>
+      <div class="affects"><b>Who this affects</b><span>Sponsored workers, domestic abuse survivors, EUSS and pre-settled status holders, BN(O) families, students and exchange participants — and anyone with a history of immigration bail or absconding.</span></div>
+      <p class="src"><span class="pre">Primary source</span><a href="https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-584-3-september-2026-accessible">Explanatory memorandum to HC 584, 3 September 2026 — GOV.UK</a></p>
+    </article>
+
+    <article class="entry" data-status="data">
+      <div class="meta"><span class="date">2 September 2026</span><span class="pill data">Statistics</span></div>
+      <h3>Commons Library briefing: statistics on small boat Channel crossings</h3>
+      <p class="sum">The House of Commons Library maintains a regularly updated briefing on Channel crossing numbers. Library briefings are written for MPs of all parties and are impartial by remit, which makes them a useful check against figures quoted in the press.</p>
+      <div class="affects"><b>Who this affects</b><span>Nobody's application directly — this is background for anyone trying to separate reported numbers from recorded ones.</span></div>
+      <p class="src"><span class="pre">Primary source</span><a href="https://commonslibrary.parliament.uk/research-briefings/cbp-10590/">Statistics on small boat Channel crossings — House of Commons Library</a></p>
+    </article>
+
+    <article class="entry" data-status="data">
+      <div class="meta"><span class="date">1 September 2026</span><span class="pill data">Statistics</span></div>
+      <h3>Commons Library briefing: asylum statistics</h3>
+      <p class="sum">Standing briefing on asylum applications, decisions, backlogs and outcomes, updated as new Home Office data is released.</p>
+      <div class="affects"><b>Who this affects</b><span>People waiting on a claim who want to understand decision timescales at a national level, and anyone citing asylum figures.</span></div>
+      <p class="src"><span class="pre">Primary source</span><a href="https://commonslibrary.parliament.uk/research-briefings/sn01403/">Asylum statistics — House of Commons Library</a></p>
+    </article>
+
+    <article class="entry" data-status="data">
+      <div class="meta"><span class="date">24 August 2026</span><span class="pill data">Statistics</span></div>
+      <h3>Commons Library briefing: the cost of naturalising as a British citizen, 1975–2026</h3>
+      <p class="sum">Traces the naturalisation fee across five decades, including in real terms. Useful if you are budgeting for citizenship and want to see how the fee has moved rather than only today's figure.</p>
+      <div class="affects"><b>Who this affects</b><span>Anyone planning a citizenship application.</span></div>
+      <p class="src"><span class="pre">Primary source</span><a href="https://commonslibrary.parliament.uk/research-briefings/cbp-9965/">Cost of naturalisation as a British citizen, 1975-2026 — House of Commons Library</a></p>
+    </article>
+
+    <article class="entry" data-status="live" data-region="scotland">
+      <div class="meta"><span class="date">Published 24 August 2026</span><span class="pill live">In force</span><span class="pill scot">Scotland</span></div>
+      <h3>Scotland publishes the second phase of its destitution strategy, covering people with no recourse to public funds</h3>
+      <p class="sum">Ending Destitution Together began in March 2021 with the aim of preventing and reducing destitution regardless of immigration status. The phase two plan sets out actions for 2026 to 2029 and covers people in Scotland subject to the NRPF condition, including those who came to work, to study, to join family, or to seek protection.</p>
+      <p class="sum">It sets out thirteen cross-cutting action areas, including child poverty, financial inclusion, violence against women and girls, and access to health and mental health services. The Scottish Government states it has invested at least £500,000 a year since 2021, and the document notes that immigration and nationality policy is reserved to the UK Parliament, which limits what Scottish powers can do.</p>
+      <div class="affects"><b>Who this affects</b><span>People in Scotland with an NRPF condition on their permission, and the services that support them.</span></div>
+      <p class="src"><span class="pre">Primary source</span><a href="https://www.gov.scot/publications/ending-destitution-together-phase-two-delivery-plan/">Ending Destitution Together: Phase Two Delivery Plan — Scottish Government</a></p>
+    </article>
+
+    <article class="entry" data-status="open" data-region="scotland">
+      <div class="meta"><span class="date">Pilot ended 31 March 2026 · no extension announced</span><span class="pill open">Not yet decided</span><span class="pill scot">Scotland</span></div>
+      <h3>Free bus travel for people seeking asylum: the Scottish pilot has ended and has not been replaced</h3>
+      <p class="sum">A £2 million national pilot gave free bus travel to people seeking asylum in Scotland. It ran from 1 December 2025 and was funded to 31 March 2026, or earlier if the money ran out. A Freedom of Information release records 119,059 journeys made and £347,997.78 claimed by bus operators as at 10 February 2026.</p>
+      <p class="sum">In a written answer dated 12 February 2026, the Minister said the pilot would operate until 31 March 2026. A Scottish Parliament committee paper records that no extension had been announced, that next steps depend on the pilot's evaluation, and that the Scottish Government is separately considering whether people seeking asylum could be added to the statutory National Concessionary Travel Schemes in the longer term.</p>
+      <p class="sum">This entry exists because the scheme is widely talked about and its status is easy to get wrong. <strong>A pilot that has ended is not a scheme you can apply to.</strong> If it returns, it will be announced by Transport Scotland.</p>
+      <p class="sum">The separate Under-22s scheme is unaffected and continues. Everyone aged 5 to 21 living in Scotland travels free on the bus, and Transport Scotland states that young people seeking asylum and refugees in that age range are eligible on the same basis as anyone else. That one is a national statutory scheme rather than a pilot.</p>
+      <div class="affects"><b>Who this affects</b><span>Adults seeking asylum in Scotland who have heard about free bus passes. Anyone holding a card from the pilot should check with their local council. Under-22s are covered by a different scheme that still runs.</span></div>
+      <p class="src"><span class="pre">Primary source</span><a href="https://www.parliament.scot/~/media/committ/12585/Petition-PE2028">Petition PE2028, Citizen Participation and Public Petitions Committee — Scottish Parliament</a></p>
+      <p class="src"><span class="pre">Also</span><a href="https://www.gov.scot/publications/foi-202600505826/">Cost and usage of asylum seeker bus passes, FOI release — Scottish Government</a></p>
+      <p class="src"><span class="pre">The under-22 scheme</span><a href="https://www.transport.gov.scot/concessionary-travel/under-22s-free-bus-travel">Under 22s free bus travel — Transport Scotland</a></p>
+    </article>
+
+    <article class="entry" data-status="open">
+      <div class="meta"><span class="date">Consultation closed 12 February 2026 · no outcome published</span><span class="pill open">Not yet decided</span></div>
+      <h3>Earned settlement: the Home Office is still analysing responses</h3>
+      <p class="sum">The consultation "A Fairer Pathway to Settlement" proposed replacing settlement after a fixed qualifying period with a model based on sustained conduct, contribution and integration. It followed the 2025 Immigration White Paper. The consultation ran from 20 November 2025 to 12 February 2026.</p>
+      <p class="sum">As of this update the GOV.UK page states that feedback is being analysed and no outcome has been published. Nothing in the proposals has changed the current settlement rules. This is one of the most rumoured topics in UK immigration right now, so the position is worth restating plainly: <strong>consulted on is not the same as decided, and decided is not the same as in force.</strong></p>
+      <div class="affects"><b>Who this affects</b><span>Potentially anyone on a route leading to indefinite leave to remain. Currently, in practice, nobody — the existing rules still apply.</span></div>
+      <p class="src"><span class="pre">Primary source</span><a href="https://www.gov.uk/government/consultations/earned-settlement">Earned settlement consultation — GOV.UK</a></p>
+    </article>
+
+  </div>
+  <p class="empty" id="empty" hidden>No entries with that status yet.</p>
+
+  <section class="watch">
+    <h2>Where these entries come from</h2>
+    <p>Everything here is drawn from public sources you can read directly. Nothing on this page is behind a login or a paywall. UK-wide immigration comes from the first five; Scottish material from the three after them.</p>
+    <div class="srcs">
+      <a href="https://www.gov.uk/government/collections/immigration-rules-statement-of-changes">
+        <div class="n">Immigration Rules: statement of changes</div>
+        <div class="d">Every statement laid before Parliament, back to 1994. Each comes with an explanatory memorandum that sets out the changes in plainer language than the rules themselves.</div>
+      </a>
+      <a href="https://www.gov.uk/guidance/immigration-rules">
+        <div class="n">The Immigration Rules</div>
+        <div class="d">The consolidated rules as they currently stand, after all changes have been applied.</div>
+      </a>
+      <a href="https://commonslibrary.parliament.uk/topic/immigration/">
+        <div class="n">House of Commons Library: immigration</div>
+        <div class="d">Impartial briefings written for MPs. Often the clearest available explanation of a contested policy, and explicitly non-partisan by remit.</div>
+      </a>
+      <a href="https://www.gov.uk/search/news-and-communications">
+        <div class="n">GOV.UK news and communications</div>
+        <div class="d">Announcements, press notices and written statements from every department, searchable and filterable by organisation.</div>
+      </a>
+      <a href="https://www.gov.uk/search/policy-papers-and-consultations">
+        <div class="n">Policy papers and consultations</div>
+        <div class="d">Where proposals appear before they become rules, and where outcomes are published once responses have been analysed.</div>
+      </a>
+      <a href="https://www.gov.scot/policies/asylum-and-refugees/latest/">
+        <div class="n">Scottish Government: asylum and refugees</div>
+        <div class="d">News and publications on devolved matters affecting people seeking protection in Scotland, including the New Scots strategy and destitution work.</div>
+      </a>
+      <a href="https://www.parliament.scot/chamber-and-committees/committees">
+        <div class="n">Scottish Parliament committees</div>
+        <div class="d">Committee correspondence and papers, where ministers are asked directly about schemes and their status. Often the only place a pilot's real position is recorded.</div>
+      </a>
+      <a href="https://transport.gov.scot/concessionary-travel/">
+        <div class="n">Transport Scotland: concessionary travel</div>
+        <div class="d">Where any return of free bus travel for people seeking asylum would be announced.</div>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>What this page is not</h2>
+    <p>It is not legal advice, and it is not a complete record of every change. A statement of changes can run to hundreds of pages; entries here cover the parts most likely to affect ordinary applicants, and will miss things that matter to someone else's situation.</p>
+    <p>If a change affects a live application or a deadline you are facing, take it to a regulated adviser rather than relying on a summary — including this one.</p>
+        <p class="privacy">We count visits so we know the site is reaching people. No cookies, no accounts, no profiles, and nothing that identifies you. Visitor numbers are collected by Cloudflare Web Analytics, which does not track individuals.</p>
+<p class="contact"><strong>Found a dead link or something wrong?</strong> Tell us at <a href="mailto:hello@yourrouteuk.com">hello@yourrouteuk.com</a>. Corrections are welcome and are made quickly.</p>
+    <p class="stamp">Updated 17 October 2026</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var statusButtons = Array.prototype.slice.call(document.querySelectorAll('.fil button[data-s]'));
+  var regionButtons = Array.prototype.slice.call(document.querySelectorAll('.fil button[data-r]'));
+  var entries = Array.prototype.slice.call(document.querySelectorAll('.entry'));
+  var empty = document.getElementById('empty');
+  var status = 'all';
+  var region = 'all';
+
+  function render() {
+    var shown = 0;
+    entries.forEach(function (e) {
+      // Entries with no data-region are UK-wide.
+      var r = e.dataset.region || 'uk';
+      var match = (status === 'all' || e.dataset.status === status) &&
+                  (region === 'all' || r === region);
+      e.hidden = !match;
+      if (match) shown++;
+    });
+    empty.hidden = shown !== 0;
+    statusButtons.forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.dataset.s === status));
+    });
+    regionButtons.forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.dataset.r === region));
+    });
+  }
+
+  statusButtons.forEach(function (b) {
+    b.addEventListener('click', function () { status = b.dataset.s; render(); });
+  });
+  regionButtons.forEach(function (b) {
+    b.addEventListener('click', function () { region = b.dataset.r; render(); });
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f6a3577e5d8a4bf1aae63923db978484"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

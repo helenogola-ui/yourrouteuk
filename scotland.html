@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="What works differently for immigrants in Scotland: health, housing, money, travel, education and legal help, with the reserved and devolved split explained.">
+<link rel="canonical" href="https://yourrouteuk.com/scotland.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Your Route UK">
+<meta property="og:title" content="Your Route Scotland">
+<meta property="og:description" content="What works differently for immigrants in Scotland: health, housing, money, travel, education and legal help, with the reserved and devolved split explained.">
+<meta property="og:url" content="https://yourrouteuk.com/scotland.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232a4fb7'/%3E%3Cpath d='M16 6l7 10-7 10-7-10z' fill='white'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <style>
+      :root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+      body{margin:0;font:14px system-ui,-apple-system,"Segoe UI",sans-serif}
+      img{max-width:100%}
+      [hidden]{display:none!important}
+    </style>
+<title>Your Route Scotland</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap">
+
+<style>
+/* Layout: same card grid as the UK hub, opened by a band explaining reserved vs devolved — the fact that makes the rest make sense. */
+:root{
+  --bg:#f6f8fb;--surface:#ffffff;--ink:#141d33;--muted:#475066;--line:#dce2ec;
+  --accent:#1f3d96;--accent-weak:#eaeffb;--deep:#141d33;--deep-ink:#f2f5fc;
+  --ok:#1f6b4a;--ok-bg:#e4f2ea;--warn:#8a5a10;--warn-bg:#fbf0dc;
+  --font-display:"Newsreader",Georgia,"Times New Roman",serif;
+  --font-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0d1220;--surface:#161e30;--ink:#e9edf6;--muted:#b2bdd2;--line:#26314a;
+    --accent:#9dbaff;--accent-weak:#1a2440;--deep:#1a2340;--deep-ink:#eef2fb;
+    --ok:#7fd3a9;--ok-bg:#15301f;--warn:#e8b667;--warn-bg:#33240d;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0d1220;--surface:#161e30;--ink:#e9edf6;--muted:#b2bdd2;--line:#26314a;
+  --accent:#9dbaff;--accent-weak:#1a2440;--deep:#1a2340;--deep-ink:#eef2fb;
+  --ok:#7fd3a9;--ok-bg:#15301f;--warn:#e8b667;--warn-bg:#33240d;color-scheme:dark;
+}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:20;background:var(--surface)}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:var(--accent)}
+h1,h2,h3{font-family:var(--font-display);font-weight:600;text-wrap:balance;margin:0}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+
+header.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:15;background:var(--surface);border-bottom:1px solid var(--line)}
+.bar .wrap{padding-block:10px}
+.brand{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.brand strong{font-family:var(--font-display);font-size:19px;font-weight:600;letter-spacing:-.01em}
+.brand span{font-family:var(--font-mono);font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+nav.chips{display:flex;gap:6px;overflow-x:auto;margin-top:9px;padding-bottom:2px;scrollbar-width:thin}
+nav.chips a{flex:0 0 auto;font-size:13px;text-decoration:none;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:4px 11px;white-space:nowrap}
+nav.chips a:hover{color:var(--accent);border-color:var(--accent)}
+
+.hero{padding-block:34px 24px}
+.hero h1{font-size:clamp(28px,6vw,42px);line-height:1.12;letter-spacing:-.015em;max-width:15ch}
+.hero p{max-width:60ch;color:var(--muted);font-size:17px;margin:14px 0 0}
+
+.split{background:var(--deep);color:var(--deep-ink)}
+.split .wrap{padding-block:26px}
+.split h2{font-size:19px;margin-bottom:6px}
+.split > .wrap > p{color:#b9c3dc;font-size:14.5px;margin:0 0 16px;max-width:64ch}
+.cols{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.col{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:9px;padding:14px 15px;min-width:0}
+.col h3{font-size:15px;color:#fff;margin-bottom:7px}
+.col ul{margin:0;padding-left:17px;display:grid;gap:4px}
+.col li{font-size:13.5px;color:#c3cce2}
+.col .tag{font-family:var(--font-mono);font-size:10px;letter-spacing:.07em;text-transform:uppercase;color:#8e9ab8;display:block;margin-bottom:6px}
+
+.help{padding-block:24px 0}
+.helpbox{background:var(--accent-weak);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px;padding:15px 16px}
+.helpbox h2{font-size:17px;margin-bottom:5px}
+.helpbox p{margin:0;font-size:14.5px;color:var(--muted)}
+.helpbox .num{font-family:var(--font-mono);font-size:17px;color:var(--ink);user-select:all;display:block;margin:8px 0 2px}
+.helpbox .when{font-size:12.5px;color:var(--muted)}
+
+section.group{padding-block:28px 4px;scroll-margin-top:118px}
+section.group > h2{font-size:23px;letter-spacing:-.01em}
+section.group > .blurb{color:var(--muted);font-size:15px;margin:6px 0 16px;max-width:64ch}
+.cards{display:grid;gap:10px}
+.card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 15px;text-decoration:none;color:inherit;min-width:0;transition:border-color .12s ease,transform .12s ease}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .top{display:flex;gap:10px;align-items:baseline;justify-content:space-between}
+.card .name{font-weight:600;font-size:16px;color:var(--ink);min-width:0}
+.card .src{flex:0 0 auto;font-family:var(--font-mono);font-size:10px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:2px 6px}
+.card .desc{font-size:14.5px;color:var(--muted);margin:5px 0 0}
+.card.free .src{color:var(--accent);border-color:var(--accent);background:var(--accent-weak)}
+.flag{display:inline-block;margin-top:10px;font-family:var(--font-mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;border-radius:4px;padding:3px 8px}
+.flag.open{color:var(--ok);background:var(--ok-bg)}
+.flag.check{color:var(--warn);background:var(--warn-bg)}
+
+.elig{padding-block:24px 0}
+.eligbox{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--warn);border-radius:10px;padding:18px 19px}
+.eligbox h2{font-size:20px;letter-spacing:-.01em;margin-bottom:8px}
+.eligbox p{font-size:15px;color:var(--muted);margin:0 0 12px;max-width:62ch}
+.eligbox p:last-of-type{margin-bottom:0}
+.eligbox p strong{color:var(--ink);font-weight:600}
+.keylinks{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;padding-top:13px;border-top:1px solid var(--line)}
+.keylinks a{font-size:13.5px;text-decoration:none;color:var(--accent);border:1px solid var(--line);border-radius:7px;padding:7px 11px;font-weight:500}
+.keylinks a:hover{border-color:var(--accent)}
+
+.note{background:var(--accent-weak);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px;padding:14px 16px;margin-top:16px}
+.note h3{font-size:16px;margin-bottom:5px}
+.note p{margin:0;font-size:14.5px;color:var(--muted)}
+
+footer{border-top:1px solid var(--line);margin-top:42px;background:var(--surface)}
+footer .wrap{padding-block:26px 34px}
+footer h2{font-size:17px;margin-bottom:8px}
+footer p{font-size:14px;color:var(--muted);max-width:66ch;margin:0 0 10px}
+.stamp{font-family:var(--font-mono);font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-top:16px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.contact{background:var(--accent-weak);border-left:3px solid var(--accent);border-radius:7px;padding:12px 14px;margin:0 0 10px;font-size:14px;color:var(--muted);max-width:66ch}
+.contact strong{color:var(--ink);font-weight:600}
+.contact a{font-weight:500}
+.privacy{font-size:12.5px;color:var(--muted);max-width:66ch;margin:0 0 10px}
+.card:hover .name,.card:focus-visible .name{color:var(--accent)}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="wrap">
+    <div class="brand">
+      <strong>Your Route Scotland</strong>
+      <span>What's different north of the border</span>
+    </div>
+    <nav class="chips" aria-label="Sections">
+      <a href="#start">Start here</a>
+      <a href="#health">Health</a>
+      <a href="#housing">Housing</a>
+      <a href="#money">Money</a>
+      <a href="#asylum">Asylum &amp; refugees</a>
+      <a href="#travel">Travel</a>
+      <a href="#learning">English &amp; education</a>
+      <a href="#legal">Legal help</a>
+      <a href="index.html">UK-wide links →</a>
+      <a href="updates.html">Updates &rarr;</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap hero">
+  <h1>Scotland runs some of this itself.</h1>
+  <p>Your visa is decided in London. Your GP, your child's school, your housing rights and several of your benefits are decided in Edinburgh — and the rules are not the same as England's. Guidance written for "the UK" is often really written for England, which is how people in Scotland end up looking in the wrong place.</p>
+</div>
+
+<div class="split">
+  <div class="wrap">
+    <h2>Which government decides what</h2>
+    <p>This single distinction explains most of the confusion. Immigration is reserved to the UK government. Most of the services you use day to day are devolved to the Scottish Government.</p>
+    <div class="cols">
+      <div class="col">
+        <span class="tag">Reserved — UK government</span>
+        <h3>Use GOV.UK for these</h3>
+        <ul>
+          <li>Visas, settlement and citizenship</li>
+          <li>Asylum claims and asylum support</li>
+          <li>Right to work and right to rent checks</li>
+          <li>eVisas and share codes</li>
+          <li>Most working-age benefits, including Universal Credit</li>
+        </ul>
+      </div>
+      <div class="col">
+        <span class="tag">Devolved — Scottish Government</span>
+        <h3>Use mygov.scot and NHS inform</h3>
+        <ul>
+          <li>NHS treatment and charges</li>
+          <li>Housing, homelessness and tenancy law</li>
+          <li>Schools, colleges and student funding</li>
+          <li>Some benefits, through Social Security Scotland</li>
+          <li>Crisis grants through your council</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap elig">
+  <div class="eligbox">
+    <h2>Devolved does not mean exempt</h2>
+    <p>This catches people out. Scotland decides who gets these payments, but the UK government decides whether your visa lets you take them — and <strong>every Social Security Scotland payment is classed as public funds</strong>. So are social housing, council homelessness assistance and Council Tax Reduction.</p>
+    <p>That includes the Scottish Child Payment, Best Start and other family payments, Funeral Support Payment, the disability payments, and Scottish Welfare Fund crisis grants. If your visa carries a <strong>no recourse to public funds</strong> condition, these are closed to you, and claiming one you are not entitled to can damage a future immigration application.</p>
+    <p>Check your eVisa. If it says <strong>"No access to public funds"</strong>, the condition applies. Links below marked <span class="flag check" style="margin:0">Check your status first</span> are affected. Links marked <span class="flag open" style="margin:0">Open to everyone</span> are not.</p>
+    <div class="keylinks">
+      <a href="https://www.gov.uk/government/publications/public-funds--2/public-funds">The official list of public funds</a>
+      <a href="https://righttoremain.org.uk/toolkit/no-recourse-to-public-funds-nrpf/">NRPF explained in plain English</a>
+      <a href="https://www.gov.uk/government/publications/application-for-change-of-conditions-of-leave-to-allow-access-to-public-funds-if-your-circumstances-change/guidance-on-applying-to-change-your-permission">Apply to have the condition removed</a>
+    </div>
+  </div>
+</div>
+
+<div class="wrap help">
+  <div class="helpbox">
+    <h2>Housing emergency in Scotland</h2>
+    <p>Shelter Scotland runs a free helpline. Scottish homelessness law differs from England's, so use a Scottish service rather than a UK-wide one.</p>
+    <span class="num">0808 800 4444</span>
+    <span class="when">Monday to Friday, 9am to 5pm. Closed on bank holidays.</span>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section class="group" id="start">
+    <h2>Start here</h2>
+    <p class="blurb">Scotland has its own public services website. If you have been using GOV.UK for everything, this is the page you have been missing.</p>
+    <div class="cards">
+      <a class="card free" href="https://www.mygov.scot/moving-to-scotland">
+        <div class="top"><span class="name">Moving to Scotland</span><span class="src">mygov.scot</span></div>
+        <p class="desc">The Scottish Government's own guide for new arrivals — registering with a GP, schools, council services, money and what to do first.</p>
+      </a>
+      <a class="card" href="https://www.mygov.scot/organisations/social-security-scotland">
+        <div class="top"><span class="name">Social Security Scotland</span><span class="src">mygov.scot</span></div>
+        <p class="desc">The Scottish benefits agency, separate from the DWP. It delivers payments that do not exist elsewhere in the UK.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="group" id="health">
+    <h2>Health</h2>
+    <p class="blurb">NHS Scotland is a separate health service with its own website and its own charging rules. Several things that cost money in England are free here.</p>
+    <div class="cards">
+      <a class="card" href="https://www.nhsinform.scot/care-support-and-rights/nhs-services/doctors/registering-with-a-gp-practice">
+        <div class="top"><span class="name">Registering with a GP practice</span><span class="src">NHS inform</span></div>
+        <p class="desc">NHS inform is Scotland's health information service. Use it rather than nhs.uk, which covers England. An NRPF condition does not stop you registering with or seeing a GP.</p>
+        <span class="flag open">Open to everyone</span>
+      </a>
+      <a class="card" href="https://www.mygov.scot/moving-to-scotland/register-with-a-gp-and-update-health-details">
+        <div class="top"><span class="name">Register with a GP after moving here</span><span class="src">mygov.scot</span></div>
+        <p class="desc">What to do about your health records and details when you arrive in Scotland.</p>
+      </a>
+      <a class="card free" href="https://www.citizensadvice.org.uk/scotland/health/help-with-health-costs/help-with-costs/">
+        <div class="top"><span class="name">Help with health costs in Scotland</span><span class="src">Free advice</span></div>
+        <p class="desc">Prescriptions are free in Scotland. Dental check-ups are free for everyone, and eye tests are free for UK residents, asylum seekers and refugees. The page sets out who else qualifies for free treatment.</p>
+        <span class="flag open">Open to everyone</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="group" id="housing">
+    <h2>Housing</h2>
+    <p class="blurb">Scottish housing law is genuinely different. Tenancies, eviction rules and the council's duties to homeless people all work differently from England, so English advice can be actively wrong here.</p>
+    <div class="cards">
+      <a class="card" href="https://www.mygov.scot/if-youre-homeless">
+        <div class="top"><span class="name">If you're homeless or have nowhere safe to stay</span><span class="src">mygov.scot</span></div>
+        <p class="desc">You can count as homeless while still having a roof — sofa-surfing, overcrowding and unsafe conditions can qualify. Every council must give homelessness advice to anyone. The duty to house you is different: homelessness assistance is public funds, so whether you get accommodation depends on your immigration status.</p>
+        <span class="flag check">Check your status first</span>
+      </a>
+      <a class="card" href="https://www.mygov.scot/browse/housing/rented-housing/private">
+        <div class="top"><span class="name">Renting from a private landlord</span><span class="src">mygov.scot</span></div>
+        <p class="desc">Scotland uses the private residential tenancy, which has no fixed end date and different eviction rules from an English tenancy.</p>
+      </a>
+      <a class="card" href="https://rentersrights.campaign.gov.scot/">
+        <div class="top"><span class="name">Know your renting rights</span><span class="src">Scottish Gov</span></div>
+        <p class="desc">The Scottish Government's plain-language campaign site for tenants.</p>
+      </a>
+      <a class="card" href="https://www.mygov.scot/apply-social-housing">
+        <div class="top"><span class="name">Applying for a council or housing association home</span><span class="src">mygov.scot</span></div>
+        <p class="desc">How the application works and who can join a waiting list. Social housing is classed as public funds, so not everyone can apply.</p>
+        <span class="flag check">Check your status first</span>
+      </a>
+      <a class="card free" href="https://scotland.shelter.org.uk/get_help">
+        <div class="top"><span class="name">Shelter Scotland: get help</span><span class="src">Free advice</span></div>
+        <p class="desc">Free housing advice under Scottish law, by phone and online. They can tell you what your status entitles you to before you approach a council, which is the safer order to do it in.</p>
+        <span class="flag open">Open to everyone</span>
+      </a>
+    </div>
+    <div class="note">
+      <h3>Find out where you stand before you apply</h3>
+      <p>Housing eligibility depends on your immigration conditions, and the rules are genuinely complicated — some people are eligible, some are not, and some are eligible for less than they expect. Shelter Scotland's advice is free and open to anyone. Getting your position checked first costs you nothing and avoids a claim you were not entitled to make.</p>
+    </div>
+  </section>
+
+  <section class="group" id="money">
+    <h2>Money and crisis support</h2>
+    <p class="blurb">Scotland has payments that exist nowhere else in the UK. All of them are classed as public funds, so read the section above before applying for any of them.</p>
+    <div class="cards">
+      <a class="card" href="https://www.mygov.scot/browse/benefits">
+        <div class="top"><span class="name">Benefits in Scotland</span><span class="src">mygov.scot</span></div>
+        <p class="desc">What exists here, including Scottish payments alongside UK-wide ones. Benefits you have paid National Insurance for are not public funds; almost everything else on this page is.</p>
+        <span class="flag check">Check your status first</span>
+      </a>
+      <a class="card" href="https://www.mygov.scot/get-help-money-child">
+        <div class="top"><span class="name">Help with money if you have a child</span><span class="src">mygov.scot</span></div>
+        <p class="desc">The Scottish family payments, which have no equivalent in England. Scottish Child Payment and Best Start are public funds.</p>
+        <span class="flag check">Check your status first</span>
+      </a>
+      <a class="card" href="https://www.mygov.scot/urgent-help-food-fuel-money">
+        <div class="top"><span class="name">Urgent help with food, fuel or money</span><span class="src">mygov.scot</span></div>
+        <p class="desc">Where to turn if you have nothing coming in. Some of what this page lists is public funds and some is not — food banks and charitable help are not. Check before applying for the funded schemes.</p>
+        <span class="flag check">Check your status first</span>
+      </a>
+      <a class="card" href="https://www.mygov.scot/scottish-welfare-fund">
+        <div class="top"><span class="name">Scottish Welfare Fund</span><span class="src">mygov.scot</span></div>
+        <p class="desc">Crisis Grants and Community Care Grants, applied for through your council. Welfare Fund payments are named on the official public funds list.</p>
+        <span class="flag check">Check your status first</span>
+      </a>
+      <a class="card" href="https://www.mygov.scot/contact-social-security-scotland">
+        <div class="top"><span class="name">Contact Social Security Scotland</span><span class="src">mygov.scot</span></div>
+        <p class="desc">Webchat, phone and post. Scottish payments are applied for here, not through the DWP. If you are unsure whether a condition on your visa blocks a payment, ask them before you apply.</p>
+      </a>
+    </div>
+    <div class="note">
+      <h3>If you have no money and no recourse to public funds</h3>
+      <p>Support that is not public funds still exists. Councils can help families with children in need, and adults with care needs may be able to get an assessment. Food banks and charitable help are not public funds. If your circumstances have changed, you can ask the Home Office to remove the NRPF condition from your permission — there is no fee, though removal is not automatic. A regulated adviser or Citizens Advice can help you work out which of these applies to you.</p>
+    </div>
+  </section>
+
+  <section class="group" id="travel">
+    <h2>Travel</h2>
+    <p class="blurb">Scotland's biggest practical advantage for families, and one many people do not know applies to them.</p>
+    <div class="cards">
+      <a class="card free" href="https://www.transport.gov.scot/concessionary-travel/under-22s-free-bus-travel">
+        <div class="top"><span class="name">Free bus travel for everyone under 22</span><span class="src">Transport Scotland</span></div>
+        <p class="desc">Everyone aged 5 to 21 living in Scotland travels free on the bus. Transport Scotland states that young people seeking asylum and refugees aged 5 to 21 are eligible on the same basis as anyone else. Under-5s already travel free and need no card. This is a national statutory scheme, not a pilot, and it is not public funds.</p>
+        <span class="flag open">Open to everyone</span>
+      </a>
+    </div>
+    <div class="note">
+      <h3>How to apply</h3>
+      <p>Most people apply online at getyournec.scot, which needs a mygov.scot myaccount. Some councils and schools also take applications through parentsportal.scot. A parent, guardian or carer applies for a child under 16; anyone 16 or over applies for themselves. You will need proof of identity and age, proof of address, and a recent photo.</p>
+      <p>If you are applying with an Application Registration Card, go through your local council instead. Councils accept a wider range of proofs than the online service. Allow about two weeks for the card either way.</p>
+    </div>
+    <div class="note">
+      <h3>Adults seeking asylum: the separate scheme has ended</h3>
+      <p>A £2 million pilot gave free bus travel to adults seeking asylum in Scotland. It ran from 1 December 2025 and was funded only to 31 March 2026. No extension has been announced, and next steps depend on the pilot's evaluation. The under-22 scheme above is unaffected and continues. If the adult scheme returns it will be announced by Transport Scotland.</p>
+    </div>
+  </section>
+
+  <section class="group" id="asylum">
+    <h2>Asylum seekers and refugees in Scotland</h2>
+    <p class="blurb">The asylum claim itself is handled by the Home Office. The services around it — housing advice, health, schools, integration support — are Scottish.</p>
+    <div class="cards">
+      <a class="card free" href="https://scottishrefugeecouncil.org.uk/">
+        <div class="top"><span class="name">Scottish Refugee Council</span><span class="src">Free advice</span></div>
+        <p class="desc">The main independent organisation for people seeking protection in Scotland.</p>
+        <span class="flag open">Open to everyone</span>
+      </a>
+      <a class="card free" href="https://scottishrefugeecouncil.org.uk/?p=58071">
+        <div class="top"><span class="name">Finding a legal representative in Scotland</span><span class="src">Free advice</span></div>
+        <p class="desc">A list of Scottish firms doing asylum and protection work, all registered with the Law Society of Scotland and the Scottish Legal Aid Board. Firms are often full, so expect to contact several. The page stresses getting advice early, because evidence deadlines are short.</p>
+      </a>
+      <a class="card" href="https://www.gov.scot/policies/asylum-and-refugees/new-scots/">
+        <div class="top"><span class="name">New Scots refugee integration strategy</span><span class="src">Scottish Gov</span></div>
+        <p class="desc">Scotland's approach to integration from the day someone arrives, delivered with COSLA and the Scottish Refugee Council. Useful for understanding what local services are meant to provide.</p>
+      </a>
+      <a class="card" href="https://www.gov.scot/policies/asylum-and-refugees/funding-support-services/">
+        <div class="top"><span class="name">Funded support services</span><span class="src">Scottish Gov</span></div>
+        <p class="desc">Which organisations the Scottish Government funds to support refugees and people seeking asylum.</p>
+      </a>
+      <a class="card free" href="https://www.gov.uk/asylum-helplines">
+        <div class="top"><span class="name">Asylum helplines</span><span class="src">Free advice</span></div>
+        <p class="desc">The UK-wide list, including who to contact in Scotland.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="group" id="learning">
+    <h2>English and education</h2>
+    <p class="blurb">Schooling and further education are devolved, and ESOL provision in Scotland is funded differently.</p>
+    <div class="cards">
+      <a class="card" href="https://www.gov.scot/news/english-classes-for-new-scots/">
+        <div class="top"><span class="name">English classes for New Scots</span><span class="src">Scottish Gov</span></div>
+        <p class="desc">Scottish Government funding for ESOL provision. Your council and local college are the places to ask about classes near you.</p>
+      </a>
+      <a class="card" href="https://www.mygov.scot/moving-to-scotland">
+        <div class="top"><span class="name">Schools and childcare after moving here</span><span class="src">mygov.scot</span></div>
+        <p class="desc">School places are arranged through your council. A child's place at a state school is not normally affected by a parent's immigration status or an NRPF condition.</p>
+        <span class="flag open">Open to everyone</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="group" id="legal">
+    <h2>Legal help in Scotland</h2>
+    <p class="blurb">Scotland has a separate legal profession and a separate legal aid system. An English solicitor directory will not help you here.</p>
+    <div class="cards">
+      <a class="card" href="https://www.lawscot.org.uk/find-a-solicitor/">
+        <div class="top"><span class="name">Find a solicitor</span><span class="src">Law Society</span></div>
+        <p class="desc">The Law Society of Scotland's register. Scottish Refugee Council also gives its phone number for help finding immigration firms.</p>
+      </a>
+      <a class="card" href="https://portal.oisc.gov.uk/s/adviser-finder">
+        <div class="top"><span class="name">Adviser Finder</span><span class="src">Regulator</span></div>
+        <p class="desc">The Immigration Advice Authority register covers the whole UK, including Scotland.</p>
+      </a>
+      <a class="card free" href="https://www.scottishwomensrightscentre.org.uk/services-migrant-rights/">
+        <div class="top"><span class="name">Scottish Women's Rights Centre: migrant rights</span><span class="src">Free advice</span></div>
+        <p class="desc">Legal support for women in Scotland, including where immigration status and safety overlap.</p>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>About this page</h2>
+    <p>This page covers what is different in Scotland. It does not repeat the UK-wide material — visas, eVisas, work rights, settlement and the asylum process itself are all on the main links page, because they are decided at UK level and are the same wherever in Britain you live.</p>
+    <p>The eligibility markers on each link are a prompt to check, not a ruling on your case. "Check your status first" means an eligibility test exists and the answer depends on the conditions attached to your own permission. It does not mean you are ineligible, and "Open to everyone" does not override anything a service tells you directly.</p>
+    <p>Nothing here is legal advice. Devolution makes the boundaries genuinely complicated, and where a question sits on the line between reserved and devolved, a regulated adviser is worth more than any summary.</p>
+        <p class="privacy">We count visits so we know the site is reaching people. No cookies, no accounts, no profiles, and nothing that identifies you. Visitor numbers are collected by Cloudflare Web Analytics, which does not track individuals.</p>
+<p class="contact"><strong>Found a dead link or something wrong?</strong> Tell us at <a href="mailto:hello@yourrouteuk.com">hello@yourrouteuk.com</a>. Corrections are welcome and are made quickly.</p>
+    <p class="stamp">Links checked 17 October 2026</p>
+  </div>
+</footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f6a3577e5d8a4bf1aae63923db978484"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

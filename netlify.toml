@@ -1,0 +1,10 @@
+# yourrouteuk.com — plain static HTML, no build step.
+# The three pages sit at the repository root and are served from there,
+# so the live URLs stay exactly as they were:
+#   /              -> index.html
+#   /scotland.html
+#   /updates.html
+
+[build]
+  publish = "."
+  command = ""

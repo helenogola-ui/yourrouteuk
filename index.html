@@ -1,0 +1,691 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="Official information for immigrants in the UK, organised by situation. Links to GOV.UK, the NHS, regulators and free regulated advice. Not advice, a signpost.">
+<link rel="canonical" href="https://yourrouteuk.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Your Route UK">
+<meta property="og:title" content="Your Route UK">
+<meta property="og:description" content="Official information for immigrants in the UK, organised by situation. Links to GOV.UK, the NHS, regulators and free regulated advice. Not advice, a signpost.">
+<meta property="og:url" content="https://yourrouteuk.com/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232a4fb7'/%3E%3Cpath d='M16 6l7 10-7 10-7-10z' fill='white'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <style>
+      :root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+      body{margin:0;font:14px system-ui,-apple-system,"Segoe UI",sans-serif}
+      img{max-width:100%}
+      [hidden]{display:none!important}
+    </style>
+<title>Your Route UK</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap">
+
+<style>
+/* Layout: one column of grouped link cards under a sticky chip rail; a dark "urgent" band breaks the flow near the top. */
+:root{
+  --bg:#f6f8fb;
+  --surface:#ffffff;
+  --ink:#141d33;
+  --muted:#475066;
+  --line:#dce2ec;
+  --accent:#1f3d96;
+  --accent-weak:#eaeffb;
+  --deep:#141d33;
+  --deep-ink:#f2f5fc;
+  --ok:#1f6b4a;
+  --ok-bg:#e4f2ea;
+  --warn:#8a5a10;
+  --warn-bg:#fbf0dc;
+  --font-display:"Newsreader",Georgia,"Times New Roman",serif;
+  --font-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0d1220;
+    --surface:#161e30;
+    --ink:#e9edf6;
+    --muted:#b2bdd2;
+    --line:#26314a;
+    --accent:#9dbaff;
+    --accent-weak:#1a2440;
+    --deep:#1a2340;
+    --deep-ink:#eef2fb;
+    --ok:#7fd3a9;
+    --ok-bg:#15301f;
+    --warn:#e8b667;
+    --warn-bg:#33240d;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0d1220;
+  --surface:#161e30;
+  --ink:#e9edf6;
+  --muted:#b2bdd2;
+  --line:#26314a;
+  --accent:#9dbaff;
+  --accent-weak:#1a2440;
+  --deep:#1a2340;
+  --deep-ink:#eef2fb;
+  --ok:#7fd3a9;
+  --ok-bg:#15301f;
+  --warn:#e8b667;
+  --warn-bg:#33240d;
+  color-scheme:dark;
+}
+
+*{box-sizing:border-box}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--font-body);
+  font-size:16px;
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:20;background:var(--surface)}
+.wrap{
+  max-width:860px;
+  margin:0 auto;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+}
+a{color:var(--accent)}
+h1,h2,h3{font-family:var(--font-display);font-weight:600;text-wrap:balance;margin:0}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+
+/* ---- header ---- */
+header.bar{
+  position:sticky;
+  top:env(safe-area-inset-top,0px);
+  z-index:15;
+  background:var(--surface);
+  border-bottom:1px solid var(--line);
+}
+.bar .wrap{padding-block:10px}
+.brand{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.brand strong{font-family:var(--font-display);font-size:19px;font-weight:600;letter-spacing:-.01em}
+.brand span{font-family:var(--font-mono);font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+nav.chips{display:flex;gap:6px;overflow-x:auto;margin-top:9px;padding-bottom:2px;scrollbar-width:thin}
+nav.chips a{
+  flex:0 0 auto;font-size:13px;text-decoration:none;color:var(--muted);
+  border:1px solid var(--line);border-radius:999px;padding:4px 11px;white-space:nowrap;
+}
+nav.chips a:hover{color:var(--accent);border-color:var(--accent)}
+
+/* ---- hero ---- */
+.hero{padding-block:34px 26px}
+.hero h1{font-size:clamp(28px,6vw,42px);line-height:1.12;letter-spacing:-.015em;max-width:16ch}
+.hero p{max-width:60ch;color:var(--muted);font-size:17px;margin:14px 0 0}
+.hero p strong{color:var(--ink);font-weight:600}
+
+/* ---- urgent band ---- */
+.urgent{background:var(--deep);color:var(--deep-ink)}
+.urgent .wrap{padding-block:22px}
+.urgent h2{font-size:18px;margin-bottom:4px}
+.urgent p{color:#b9c3dc;font-size:14px;margin:0 0 14px;max-width:62ch}
+.lines{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.line{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:8px;padding:12px 13px;min-width:0}
+.line .who{font-size:13px;color:#b9c3dc;margin-bottom:3px}
+.line .num{font-family:var(--font-mono);font-size:17px;letter-spacing:.01em;color:#fff;user-select:all;word-break:break-word}
+.line .when{font-size:12px;color:#8e9ab8;margin-top:3px}
+.urgent a{color:#a9c2ff}
+
+/* ---- search ---- */
+.find{padding-block:22px 4px}
+.find label{display:block;font-family:var(--font-mono);font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.find input{
+  width:100%;font:inherit;font-size:16px;padding:11px 13px;color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:8px;
+}
+.find input::placeholder{color:var(--muted)}
+.count{font-size:13px;color:var(--muted);margin:8px 0 0;min-height:20px}
+
+/* ---- sections ---- */
+section.group{padding-block:26px 4px;scroll-margin-top:118px}
+section.group > h2{font-size:23px;letter-spacing:-.01em}
+section.group > .blurb{color:var(--muted);font-size:15px;margin:6px 0 16px;max-width:64ch}
+.cards{display:grid;gap:10px}
+.card{
+  display:block;background:var(--surface);border:1px solid var(--line);border-radius:10px;
+  padding:14px 15px;text-decoration:none;color:inherit;min-width:0;
+  transition:border-color .12s ease,transform .12s ease;
+}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card .top{display:flex;gap:10px;align-items:baseline;justify-content:space-between}
+.card .name{font-weight:600;font-size:16px;color:var(--ink);min-width:0}
+.card .src{
+  flex:0 0 auto;font-family:var(--font-mono);font-size:10px;letter-spacing:.07em;text-transform:uppercase;
+  color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:2px 6px;
+}
+.card .desc{font-size:14.5px;color:var(--muted);margin:5px 0 0}
+.card.free .src{color:var(--accent);border-color:var(--accent);background:var(--accent-weak)}
+.flag{display:inline-block;margin-top:10px;font-family:var(--font-mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;border-radius:4px;padding:3px 8px}
+.flag.open{color:var(--ok);background:var(--ok-bg)}
+.flag.check{color:var(--warn);background:var(--warn-bg)}
+
+/* ---- eligibility explainer ---- */
+.elig{padding-block:26px 0}
+.eligbox{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--warn);border-radius:10px;padding:18px 19px}
+.eligbox h2{font-size:20px;letter-spacing:-.01em;margin-bottom:8px}
+.eligbox > p{font-size:15px;color:var(--muted);margin:0 0 14px;max-width:62ch}
+.eligbox > p strong{color:var(--ink);font-weight:600}
+.steps{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));margin-bottom:14px}
+.step{min-width:0}
+.step .k{font-family:var(--font-mono);font-size:10px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:4px}
+.step p{margin:0;font-size:14px;color:var(--muted)}
+.step p strong{color:var(--ink);font-weight:600}
+.keylinks{display:flex;gap:8px;flex-wrap:wrap;padding-top:13px;border-top:1px solid var(--line)}
+.keylinks a{font-size:13.5px;text-decoration:none;color:var(--accent);border:1px solid var(--line);border-radius:7px;padding:7px 11px;font-weight:500}
+.keylinks a:hover{border-color:var(--accent)}
+
+/* ---- callout ---- */
+.note{
+  background:var(--accent-weak);border:1px solid var(--line);border-left:3px solid var(--accent);
+  border-radius:8px;padding:14px 16px;margin-top:16px;
+}
+.note h3{font-size:16px;margin-bottom:5px}
+.note p{margin:0;font-size:14.5px;color:var(--muted)}
+.note p + p{margin-top:8px}
+
+/* ---- footer ---- */
+footer{border-top:1px solid var(--line);margin-top:40px;background:var(--surface)}
+footer .wrap{padding-block:26px 34px}
+footer h2{font-size:17px;margin-bottom:8px}
+footer p{font-size:14px;color:var(--muted);max-width:66ch;margin:0 0 10px}
+.stamp{font-family:var(--font-mono);font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-top:16px}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.contact{background:var(--accent-weak);border-left:3px solid var(--accent);border-radius:7px;padding:12px 14px;margin:0 0 10px;font-size:14px;color:var(--muted);max-width:66ch}
+.contact strong{color:var(--ink);font-weight:600}
+.contact a{font-weight:500}
+.privacy{font-size:12.5px;color:var(--muted);max-width:66ch;margin:0 0 10px}
+.card:hover .name,.card:focus-visible .name{color:var(--accent)}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="wrap">
+    <div class="brand">
+      <strong>Your Route UK</strong>
+      <span>Official links, one place</span>
+    </div>
+    <nav class="chips" aria-label="Sections">
+      <a href="#everyone">Everyone</a>
+      <a href="#students">Students</a>
+      <a href="#graduates">Graduates</a>
+      <a href="#workers">Workers</a>
+      <a href="#asylum">Asylum &amp; refugees</a>
+      <a href="#family">Family</a>
+      <a href="#eu">EU, EEA &amp; Swiss</a>
+      <a href="#settle">Settlement</a>
+      <a href="#life">Daily life</a>
+      <a href="#problems">When things go wrong</a>
+      <a href="#advice">Getting advice</a>
+      <a href="scotland.html">Scotland →</a>
+      <a href="updates.html">Updates →</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap hero">
+  <h1>Find the official answer, not the rumour.</h1>
+  <p>Immigration rules change often, and bad information is expensive. This page does not explain the rules — it points you straight to the organisations allowed to tell you what they are: <strong>GOV.UK, the NHS, and regulated charities that give advice for free.</strong></p>
+</div>
+
+<div class="urgent">
+  <div class="wrap">
+    <h2>If you need help today</h2>
+    <p>These lines are run by charities, not the Home Office. They are free to call.</p>
+    <div class="lines">
+      <div class="line">
+        <div class="who">Asylum support — adults and their dependants</div>
+        <div class="num">0808 801 0503</div>
+        <div class="when">Migrant Help · Mon–Fri 8am–8pm, 24h for emergencies</div>
+      </div>
+      <div class="line">
+        <div class="who">Children in England claiming asylum alone</div>
+        <div class="num">0808 175 3499</div>
+        <div class="when">Refugee Council · Mon–Fri 8:30am–5:30pm</div>
+      </div>
+      <div class="line">
+        <div class="who">Problems at work, unpaid wages, exploitation</div>
+        <div class="num">0300 4000 100</div>
+        <div class="when">Work Rights Centre · London &amp; Manchester</div>
+      </div>
+    </div>
+    <p style="margin-top:14px;margin-bottom:0">Full list of asylum helplines, including Scotland and Wales: <a href="https://www.gov.uk/asylum-helplines">gov.uk/asylum-helplines</a></p>
+  </div>
+</div>
+
+<div class="wrap elig">
+  <div class="eligbox">
+    <h2>Before you apply for anything, check what your visa allows</h2>
+    <p>Most UK visas carry a condition called <strong>no recourse to public funds</strong>. It blocks most benefits, social housing and council homelessness help. Claiming something you are not entitled to can damage a future immigration application, so this is worth two minutes before you fill in any form.</p>
+    <div class="steps">
+      <div class="step">
+        <span class="k">1 — Check your own status</span>
+        <p>Open your eVisa. If it says <strong>"No access to public funds"</strong> or <strong>"No public funds"</strong>, the condition applies to you. Your Home Office grant letter or email says the same thing.</p>
+      </div>
+      <div class="step">
+        <span class="k">2 — Know what counts</span>
+        <p>Public funds includes Universal Credit, Child Benefit, Housing Benefit, social housing, homelessness assistance, Council Tax Reduction and all Social Security Scotland payments.</p>
+      </div>
+      <div class="step">
+        <span class="k">3 — Know what doesn't</span>
+        <p>Benefits you paid National Insurance for are <strong>not</strong> public funds — State Pension, Statutory Sick Pay, New Style JSA and ESA, Maternity Allowance. You must still meet each one's own rules.</p>
+      </div>
+    </div>
+    <p style="margin-bottom:0">Links below marked <span class="flag check" style="margin:0">Check your status first</span> are ones where this applies. Links marked <span class="flag open" style="margin:0">Open to everyone</span> are not affected by immigration status at all.</p>
+    <div class="keylinks">
+      <a href="https://www.gov.uk/government/publications/public-funds--2/public-funds">The official list of public funds</a>
+      <a href="https://righttoremain.org.uk/toolkit/no-recourse-to-public-funds-nrpf/">NRPF explained in plain English</a>
+      <a href="https://www.gov.uk/government/publications/application-for-change-of-conditions-of-leave-to-allow-access-to-public-funds-if-your-circumstances-change/guidance-on-applying-to-change-your-permission">Apply to have the condition removed</a>
+    </div>
+  </div>
+</div>
+
+<div class="wrap find">
+  <label for="q">Search these links</label>
+  <input id="q" type="search" placeholder="e.g. share code, GP, visa, housing" autocomplete="off">
+  <p class="count" id="count" role="status"></p>
+</div>
+
+<main class="wrap">
+
+  <section class="group" id="everyone">
+    <h2>Everyone, whatever your status</h2>
+    <p class="blurb">The four things almost every person needs in their first weeks, and the one page that covers every visa route.</p>
+    <div class="cards">
+      <a class="card" href="https://www.gov.uk/browse/visas-immigration">
+        <div class="top"><span class="name">Visas and immigration: every route</span><span class="src">GOV.UK</span></div>
+        <p class="desc">The master index — visiting, working, studying, family, asylum, settlement and appeals.</p>
+      </a>
+      <a class="card" href="https://www.gov.uk/evisa">
+        <div class="top"><span class="name">Set up your eVisa and UKVI account</span><span class="src">GOV.UK</span></div>
+        <p class="desc">Physical cards have been replaced by an online status. If you have not set up your UKVI account yet, start here.</p>
+      </a>
+      <a class="card" href="https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status">
+        <div class="top"><span class="name">Get a share code to prove your status</span><span class="src">GOV.UK</span></div>
+        <p class="desc">Employers, landlords and border staff ask for this. A code lasts 90 days and you can get a new one whenever you need it.</p>
+      </a>
+      <a class="card" href="https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/">
+        <div class="top"><span class="name">Register with a GP surgery</span><span class="src">NHS</span></div>
+        <p class="desc">You do not need ID, proof of address or proof of immigration status to register. If a surgery refuses you, it must write and explain why within 14 days.</p>
+        <span class="flag open">Open to everyone</span>
+      </a>
+      <a class="card" href="https://www.gov.uk/apply-national-insurance-number">
+        <div class="top"><span class="name">Apply for a National Insurance number</span><span class="src">GOV.UK</span></div>
+        <p class="desc">You can start work before it arrives if you can prove your right to work. Check your eVisa first — you may already have one.</p>
+      </a>
+      <a class="card" href="https://www.gov.uk/prove-right-to-work">
+        <div class="top"><span class="name">Prove your right to work</span><span class="src">GOV.UK</span></div>
+        <p class="desc">What to give an employer when they run their check.</p>
+      </a>
+      <a class="card free" href="updates.html">
+        <div class="top"><span class="name">Updates: what changed and when</span><span class="src">This site</span></div>
+        <p class="desc">Dated summaries of rule changes, consultations and Commons Library briefings — each one linked to the original document.</p>
+      </a>
+      <a class="card free" href="scotland.html">
+        <div class="top"><span class="name">If you live in Scotland</span><span class="src">This site</span></div>
+        <p class="desc">Health, housing, money and education work differently here, and English guidance can be wrong for you. Start with the Scotland page.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="group" id="students">
+    <h2>Students</h2>
+    <p class="blurb">Your university's international team is your first stop. UKCISA is the second — a national charity whose advice is free and independent of your institution.</p>
+    <div class="cards">
+      <a class="card" href="https://www.gov.uk/student-visa">
+        <div class="top"><span class="name">Student visa</span><span class="src">GOV.UK</span></div>
+        <p class="desc">Eligibility, money you need, documents, fees and how to apply.</p>
+      </a>
+      <a class="card free" href="https://www.ukcisa.org.uk/student-advice/">
+        <div class="top"><span class="name">UKCISA student advice</span><span class="src">Free advice</span></div>
+        <p class="desc">Independent guidance on immigration, fees, working and life in the UK, written for international students.</p>
+      </a>
+      <a class="card free" href="https://www.ukcisa.org.uk/about-us/student-advice-line/">
+        <div class="top"><span class="name">UKCISA student advice line</span><span class="src">Free advice</span></div>
+        <p class="desc">Speak to a qualified adviser when the website does not answer your question.</p>
+      </a>
+      <a class="card" href="https://www.ukcisa.org.uk/student-advice/working/student-work/">
+        <div class="top"><span class="name">Working as a student</span><span class="src">Charity</span></div>
+        <p class="desc">What your visa allows, what counts as a week, and the kinds of work that are never permitted.</p>
+      </a>
+      <a class="card" href="https://www.ukcisa.org.uk/student-advice/find-your-fee-status/">
+        <div class="top"><span class="name">Home or overseas fee status</span><span class="src">Charity</span></div>
+        <p class="desc">Fee status is decided separately from immigration status, and it is worth checking rather than assuming.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="group" id="graduates">
+    <h2>Graduates</h2>
+    <p class="blurb">The window between finishing a course and your student visa expiring is short, and most routes must be applied for from inside the UK.</p>
+    <div class="cards">
+      <a class="card" href="https://www.gov.uk/graduate-visa">
+        <div class="top"><span class="name">Graduate visa</span><span class="src">GOV.UK</span></div>
+        <p class="desc">Post-study work for people who finished an eligible UK course — eligibility, length and how to apply.</p>
+      </a>
+      <a class="card" href="https://www.ukcisa.org.uk/student-advice/working/working-after-studies/">
+        <div class="top"><span class="name">Working after your studies</span><span class="src">Charity</span></div>
+        <p class="desc">Compares the routes open to you once the course ends, including switching rather than leaving.</p>
+      </a>
+      <a class="card" href="https://www.gov.uk/skilled-worker-visa">
+        <div class="top"><span class="name">Skilled Worker visa</span><span class="src">GOV.UK</span></div>
+        <p class="desc">The main sponsored work route, and the usual next step after a Graduate visa.</p>
+      </a>
+      <a class="card" href="https://www.gov.uk/browse/visas-immigration/work-visas">
+        <div class="top"><span class="name">All work visas</span><span class="src">GOV.UK</span></div>
+        <p class="desc">Every work route in one list — useful if the obvious one does not fit your situation.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="group" id="workers">
+    <h2>Workers</h2>
+    <p class="blurb">Your employment rights do not depend on your immigration status. Minimum wage, holiday pay and protection from discrimination apply to you.</p>
+    <div class="cards">
+      <a class="card" href="https://www.gov.uk/browse/visas-immigration/work-visas">
+        <div class="top"><span class="name">Work visas and right to work</span><span class="src">GOV.UK</span></div>
+        <p class="desc">Skilled Worker, Graduate, Health and Care, seasonal and temporary routes.</p>
+      </a>
+      <a class="card free" href="https://www.workrightscentre.org/get-help/">
+        <div class="top"><span class="name">Work Rights Centre: get help</span><span class="src">Free advice</span></div>
+        <p class="desc">A charity that helps migrants with unpaid wages, unfair dismissal and exploitation, including employment tribunal cases.</p>
+      </a>
+      <a class="card" href="https://www.workrightscentre.org/work-rights/">
+        <div class="top"><span class="name">Understand your work rights</span><span class="src">Charity</span></div>
+        <p class="desc">What you are owed depends on your employment status — employee, worker or genuinely self-employed.</p>
+      </a>
+      <a class="card" href="https://www.gov.uk/browse/working">
+        <div class="top"><span class="name">Working, jobs and pensions</span><span class="src">GOV.UK</span></div>
+        <p class="desc">Contracts, pay, holiday, redundancy and what to do about a workplace dispute.</p>
+      </a>
+      <a class="card" href="https://righttoremain.org.uk/toolkit/work-exploitation-and-migrant-workers-rights/">
+        <div class="top"><span class="name">Work exploitation and migrant workers' rights</span><span class="src">Charity</span></div>
+        <p class="desc">What to do if your sponsor or employer is using your visa as leverage.</p>
+      </a>
+    </div>
+    <div class="note">
+      <h3>If your job is tied to a sponsor</h3>
+      <p>Losing a sponsored job affects your permission to stay, and the timescales are tight. Get advice from a regulated adviser before you resign, accept a settlement, or agree to anything in writing.</p>
+    </div>
+  </section>
+
+  <section class="group" id="asylum">
+    <h2>Asylum seekers and refugees</h2>
+    <p class="blurb">Charities run the asylum helplines and they do not make decisions on claims. Talking to them does not affect your case.</p>
+    <div class="cards">
+      <a class="card" href="https://www.gov.uk/claim-asylum">
+        <div class="top"><span class="name">Claim asylum in the UK</span><span class="src">GOV.UK</span></div>
+        <p class="desc">Who can claim, how the process works, and what happens at each stage.</p>
+      </a>
+      <a class="card" href="https://www.gov.uk/asylum-support">
+        <div class="top"><span class="name">Asylum support: housing and money</span><span class="src">GOV.UK</span></div>
+        <p class="desc">What you may get while you wait, who is eligible, and how to claim — including short-term support after a refusal.</p>
+      </a>
+      <a class="card free" href="https://www.migranthelpuk.org/Pages/Category/asylum/">
+        <div class="top"><span class="name">Migrant Help: asylum services</span><span class="src">Free advice</span></div>
+        <p class="desc">Independent advice and guidance for people seeking asylum, by phone, webchat or contact form.</p>
+      </a>
+      <a class="card free" href="https://righttoremain.org.uk/toolkit/">
+        <div class="top"><span class="name">The Right to Remain Toolkit</span><span class="src">Free guide</span></div>
+        <p class="desc">A plain-English, step-by-step guide to the asylum and immigration system — screening, the substantive interview, decisions, appeals and fresh claims. Written for people without a lawyer as much as with one.</p>
+      </a>
+      <a class="card" href="https://righttoremain.org.uk/toolkit/destitution-and-housing/">
+        <div class="top"><span class="name">If you have no money, food or accommodation</span><span class="src">Charity</span></div>
+        <p class="desc">Where to turn when support has stopped or has not started.</p>
+      </a>
+      <a class="card free" href="https://www.gov.uk/asylum-helplines">
+        <div class="top"><span class="name">All asylum helplines</span><span class="src">Free advice</span></div>
+        <p class="desc">Who to call for housing problems, money, English classes, schools, legal representation — and the Refugee Council line for children in England arriving alone.</p>
+      </a>
+      <a class="card" href="https://scottishrefugeecouncil.org.uk/">
+        <div class="top"><span class="name">Scottish Refugee Council</span><span class="src">Charity</span></div>
+        <p class="desc">Advice and support for people seeking protection in Scotland.</p>
+      </a>
+      <a class="card" href="https://wrc.wales/">
+        <div class="top"><span class="name">Welsh Refugee Council</span><span class="src">Charity</span></div>
+        <p class="desc">Advice and support for people seeking protection in Wales.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="group" id="family">
+    <h2>Family and partners</h2>
+    <p class="blurb">Family routes have financial requirements and documentary evidence rules that catch people out. Read the requirements before you book anything.</p>
+    <div class="cards">
+      <a class="card" href="https://www.gov.uk/browse/visas-immigration/family-visas">
+        <div class="top"><span class="name">Family visas</span><span class="src">GOV.UK</span></div>
+        <p class="desc">Partner, spouse, child, parent and dependant routes.</p>
+      </a>
+      <a class="card" href="https://righttoremain.org.uk/toolkit/family/">
+        <div class="top"><span class="name">Bringing an adult family member to the UK</span><span class="src">Charity</span></div>
+        <p class="desc">What the rules actually require, explained without jargon.</p>
+      </a>
+      <a class="card" href="https://righttoremain.org.uk/toolkit/children/">
+        <div class="top"><span class="name">Applying to stay because you have children</span><span class="src">Charity</span></div>
+        <p class="desc">How children's circumstances affect an application to remain.</p>
+      </a>
+      <a class="card free" href="https://righttoremain.org.uk/toolkit/migrants-affected-by-domestic-abuse/">
+        <div class="top"><span class="name">If you are affected by domestic abuse</span><span class="src">Free guide</span></div>
+        <p class="desc">There are routes that do not depend on staying with your partner. Your status is not a reason to stay in danger.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="group" id="eu">
+    <h2>EU, EEA and Swiss citizens</h2>
+    <p class="blurb">The main deadline has passed, but late applications are still possible for people with reasonable grounds for missing it.</p>
+    <div class="cards">
+      <a class="card" href="https://www.gov.uk/browse/visas-immigration/eu-eea-swiss">
+        <div class="top"><span class="name">EU, EEA and Swiss citizens</span><span class="src">GOV.UK</span></div>
+        <p class="desc">Settled and pre-settled status, family permits and Frontier Worker permits.</p>
+      </a>
+      <a class="card" href="https://www.gov.uk/settled-status-eu-citizens-families">
+        <div class="top"><span class="name">EU Settlement Scheme</span><span class="src">GOV.UK</span></div>
+        <p class="desc">Applying, moving from pre-settled to settled status, and what counts as reasonable grounds for a late application.</p>
+      </a>
+      <a class="card" href="https://righttoremain.org.uk/toolkit/eu/">
+        <div class="top"><span class="name">EEA nationals: the toolkit chapter</span><span class="src">Charity</span></div>
+        <p class="desc">Plain-English version, including what happens if you were never told you needed to apply.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="group" id="settle">
+    <h2>Settlement and citizenship</h2>
+    <p class="blurb">Indefinite leave to remain and citizenship are two separate applications, with different requirements and different fees.</p>
+    <div class="cards">
+      <a class="card" href="https://www.gov.uk/browse/visas-immigration/settle-in-the-uk">
+        <div class="top"><span class="name">Ways to settle in the UK</span><span class="src">GOV.UK</span></div>
+        <p class="desc">Every route to indefinite leave to remain, and where citizenship follows.</p>
+      </a>
+      <a class="card" href="https://www.gov.uk/indefinite-leave-to-remain">
+        <div class="top"><span class="name">Check if you can get indefinite leave to remain</span><span class="src">GOV.UK</span></div>
+        <p class="desc">A checker that points you to the right ILR route for your circumstances.</p>
+      </a>
+      <a class="card" href="https://www.gov.uk/british-citizenship">
+        <div class="top"><span class="name">Check if you can become a British citizen</span><span class="src">GOV.UK</span></div>
+        <p class="desc">Citizenship is a separate application from settlement, with its own requirements and fee.</p>
+      </a>
+      <a class="card" href="https://www.gov.uk/long-residence">
+        <div class="top"><span class="name">Settlement after 10 years (long residence)</span><span class="src">GOV.UK</span></div>
+        <p class="desc">For people who have held lawful permission continuously for a decade.</p>
+      </a>
+      <a class="card" href="https://righttoremain.org.uk/toolkit/10-year-route-to-indefinite-leave-to-remain/">
+        <div class="top"><span class="name">The 10-year route to settlement</span><span class="src">Charity</span></div>
+        <p class="desc">How continuous leave works, and what breaks it.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="group" id="life">
+    <h2>Daily life: homes, money, school, driving</h2>
+    <p class="blurb">The practical machinery nobody explains on arrival.</p>
+    <div class="cards">
+      <a class="card" href="https://www.gov.uk/browse/housing-local-services">
+        <div class="top"><span class="name">Housing and local services</span><span class="src">GOV.UK</span></div>
+        <p class="desc">Renting, council tax, repairs, and what your local council is responsible for. Private renting is open to anyone with the right to rent, but social housing, homelessness help and Council Tax Reduction are public funds.</p>
+        <span class="flag check">Check your status first</span>
+      </a>
+      <a class="card" href="https://www.gov.uk/prove-right-to-rent">
+        <div class="top"><span class="name">Prove your right to rent</span><span class="src">GOV.UK</span></div>
+        <p class="desc">What a landlord in England is allowed to ask for, so you can tell a lawful check from a dodgy one.</p>
+      </a>
+      <a class="card free" href="https://england.shelter.org.uk/get_help">
+        <div class="top"><span class="name">Shelter: housing help (England)</span><span class="src">Free advice</span></div>
+        <p class="desc">Emergency and everyday housing advice, including eviction and homelessness. They can tell you what your status entitles you to before you approach a council.</p>
+        <span class="flag open">Open to everyone</span>
+      </a>
+      <a class="card free" href="https://scotland.shelter.org.uk/get_help">
+        <div class="top"><span class="name">Shelter Scotland: housing advice</span><span class="src">Free advice</span></div>
+        <p class="desc">Scottish housing law differs from England's — use this one if you are in Scotland.</p>
+        <span class="flag open">Open to everyone</span>
+      </a>
+      <a class="card" href="https://www.gov.uk/browse/education">
+        <div class="top"><span class="name">Education and learning</span><span class="src">GOV.UK</span></div>
+        <p class="desc">School places and admissions, childcare, college and university. A child's place at a state school is not normally affected by a parent's immigration status or an NRPF condition.</p>
+        <span class="flag open">Open to everyone</span>
+      </a>
+      <a class="card" href="https://www.gov.uk/driving-nongb-licence">
+        <div class="top"><span class="name">Driving on a non-GB licence</span><span class="src">GOV.UK</span></div>
+        <p class="desc">How long you can use your existing licence, and when you must exchange or retake.</p>
+      </a>
+      <a class="card" href="https://www.gov.uk/browse/benefits">
+        <div class="top"><span class="name">Benefits and financial support</span><span class="src">GOV.UK</span></div>
+        <p class="desc">Most benefits listed here are public funds and are blocked by an NRPF condition. Contribution-based ones you have paid National Insurance for are not. Check which is which before claiming.</p>
+        <span class="flag check">Check your status first</span>
+      </a>
+      <a class="card free" href="https://righttoremain.org.uk/toolkit/no-recourse-to-public-funds-nrpf/">
+        <div class="top"><span class="name">No recourse to public funds (NRPF)</span><span class="src">Free guide</span></div>
+        <p class="desc">What the condition blocks, what stays available, how to check whether you have it, and how to ask the Home Office to remove it. Read this before claiming anything.</p>
+        <span class="flag open">Open to everyone</span>
+      </a>
+      <a class="card" href="https://www.gov.uk/government/publications/application-for-change-of-conditions-of-leave-to-allow-access-to-public-funds-if-your-circumstances-change/guidance-on-applying-to-change-your-permission">
+        <div class="top"><span class="name">Apply to remove the NRPF condition</span><span class="src">GOV.UK</span></div>
+        <p class="desc">If your circumstances have changed, you can ask for the condition to be lifted. There is no fee. Removal is not automatic and depends on the permission you hold.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="group" id="problems">
+    <h2>When things go wrong</h2>
+    <p class="blurb">Refusals, errors and expiring permission all have deadlines. Acting late is usually worse than acting imperfectly.</p>
+    <div class="cards">
+      <a class="card" href="https://www.gov.uk/browse/visas-immigration/immigration-appeals">
+        <div class="top"><span class="name">Appeals and status problems</span><span class="src">GOV.UK</span></div>
+        <p class="desc">Appealing a visa, settlement or asylum decision, and fixing problems with your status.</p>
+      </a>
+      <a class="card" href="https://www.gov.uk/evisa/report-error-evisa">
+        <div class="top"><span class="name">Report an error with your eVisa</span><span class="src">GOV.UK</span></div>
+        <p class="desc">If your status, date of birth or name is wrong, or your share code will not generate.</p>
+      </a>
+      <a class="card" href="https://righttoremain.org.uk/section-3c-leave/">
+        <div class="top"><span class="name">Section 3C leave</span><span class="src">Charity</span></div>
+        <p class="desc">Why your permission can continue after your visa expiry date while an in-time application is pending.</p>
+      </a>
+      <a class="card" href="https://righttoremain.org.uk/toolkit/preparingappeal/">
+        <div class="top"><span class="name">Preparing an appeal after a refusal</span><span class="src">Charity</span></div>
+        <p class="desc">What an appeal involves and how to build the evidence for it.</p>
+      </a>
+      <a class="card" href="https://righttoremain.org.uk/enforcement/">
+        <div class="top"><span class="name">Reporting and immigration raids</span><span class="src">Charity</span></div>
+        <p class="desc">Know your rights before you need them.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="group" id="advice">
+    <h2>Getting advice you can trust</h2>
+    <p class="blurb">In the UK it is a criminal offence to give immigration advice unless you are regulated. Check anyone before you pay them.</p>
+    <div class="cards">
+      <a class="card" href="https://www.gov.uk/find-an-immigration-adviser">
+        <div class="top"><span class="name">Find a regulated immigration adviser</span><span class="src">GOV.UK</span></div>
+        <p class="desc">How adviser levels work, what advisers can and cannot do, and how to complain about one.</p>
+      </a>
+      <a class="card" href="https://portal.oisc.gov.uk/s/adviser-finder">
+        <div class="top"><span class="name">Adviser Finder</span><span class="src">Regulator</span></div>
+        <p class="desc">Search the Immigration Advice Authority's register for advisers near you, free and paid.</p>
+      </a>
+      <a class="card" href="https://www.gov.uk/government/publications/list-of-prohibited-or-suspended-immigration-advisers">
+        <div class="top"><span class="name">Banned and suspended advisers</span><span class="src">GOV.UK</span></div>
+        <p class="desc">People prohibited from acting as immigration advisers. Worth a search before you hand over money.</p>
+      </a>
+      <a class="card free" href="https://www.citizensadvice.org.uk/">
+        <div class="top"><span class="name">Citizens Advice</span><span class="src">Free advice</span></div>
+        <p class="desc">Free help with benefits, work, housing, debt and consumer problems, in person and online. Advice is available whatever your immigration status.</p>
+        <span class="flag open">Open to everyone</span>
+      </a>
+      <a class="card" href="https://www.lawscot.org.uk/find-a-solicitor/">
+        <div class="top"><span class="name">Find a solicitor (Scotland)</span><span class="src">Law Society</span></div>
+        <p class="desc">Search for a solicitor who handles immigration work in Scotland.</p>
+      </a>
+      <a class="card" href="https://solicitors.lawsociety.org.uk/">
+        <div class="top"><span class="name">Find a solicitor (England &amp; Wales)</span><span class="src">Law Society</span></div>
+        <p class="desc">The official register for England and Wales.</p>
+      </a>
+    </div>
+    <div class="note">
+      <h3>Signs you are being scammed</h3>
+      <p>Anyone who guarantees a visa, asks you to lie on a form, refuses to give a written fee quote, insists on cash, or holds on to your passport is not someone to trust. Nobody can promise a Home Office decision.</p>
+      <p>If you have already paid an unregulated person, you cannot get your money back through the regulator — but reporting them still protects the next person.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>What this site is</h2>
+    <p>A signpost, kept deliberately thin. Every link goes to an organisation that is allowed to give you the answer — the government, the NHS, a regulator, or a charity with regulated advisers. Nothing here is legal advice, and it is not a substitute for advice about your own case.</p>
+    <p>Rules change at short notice and fees change more often than that. Treat the linked page as the truth and this page as a map to it. If you find a link that has moved or an organisation that has closed, please say so.</p>
+        <p class="privacy">We count visits so we know the site is reaching people. No cookies, no accounts, no profiles, and nothing that identifies you. Visitor numbers are collected by Cloudflare Web Analytics, which does not track individuals.</p>
+<p class="contact"><strong>Found a dead link or something wrong?</strong> Tell us at <a href="mailto:hello@yourrouteuk.com">hello@yourrouteuk.com</a>. Corrections are welcome and are made quickly.</p>
+    <p class="stamp">Links checked 18 October 2026</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var q = document.getElementById('q');
+  var count = document.getElementById('count');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var groups = Array.prototype.slice.call(document.querySelectorAll('section.group'));
+
+  cards.forEach(function (c) { c.dataset.hay = c.textContent.toLowerCase(); });
+
+  function run() {
+    var term = q.value.trim().toLowerCase();
+    if (!term) {
+      cards.forEach(function (c) { c.hidden = false; });
+      groups.forEach(function (g) { g.hidden = false; });
+      count.textContent = '';
+      return;
+    }
+    var hits = 0;
+    cards.forEach(function (c) {
+      var match = c.dataset.hay.indexOf(term) !== -1;
+      c.hidden = !match;
+      if (match) hits++;
+    });
+    groups.forEach(function (g) {
+      g.hidden = g.querySelectorAll('.card:not([hidden])').length === 0;
+    });
+    count.textContent = hits === 0
+      ? 'No links match “' + q.value.trim() + '”. Try a shorter word.'
+      : hits + (hits === 1 ? ' link' : ' links') + ' match.';
+  }
+
+  q.addEventListener('input', run);
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f6a3577e5d8a4bf1aae63923db978484"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
