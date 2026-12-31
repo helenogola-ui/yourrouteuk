@@ -207,6 +207,8 @@ footer p{font-size:14px;color:var(--muted);max-width:66ch;margin:0 0 10px}
 .card:hover .name,.card:focus-visible .name{text-decoration:underline}
 .card .name::after{content:'\00a0\2192';color:var(--accent);font-weight:500}
 .card:hover{background:var(--accent-weak)}
+.results{margin-top:14px}
+.results .from{display:block;margin-top:9px;font-family:var(--font-mono);font-size:10px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -295,6 +297,7 @@ footer p{font-size:14px;color:var(--muted);max-width:66ch;margin:0 0 10px}
   <label for="q">Search these links</label>
   <input id="q" type="search" placeholder="e.g. share code, GP, visa, housing" autocomplete="off">
   <p class="count" id="count" role="status"></p>
+  <div class="cards results" id="results" hidden></div>
 </div>
 
 <main class="wrap">
@@ -658,34 +661,55 @@ footer p{font-size:14px;color:var(--muted);max-width:66ch;margin:0 0 10px}
 (function () {
   var q = document.getElementById('q');
   var count = document.getElementById('count');
-  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
-  var groups = Array.prototype.slice.call(document.querySelectorAll('section.group'));
+  var results = document.getElementById('results');
+  var main = document.querySelector('main');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('main .card'));
 
-  cards.forEach(function (c) { c.dataset.hay = c.textContent.toLowerCase(); });
+  cards.forEach(function (c) {
+    c.dataset.hay = c.textContent.toLowerCase();
+    var section = c.closest('section.group');
+    var heading = section ? section.querySelector('h2') : null;
+    c.dataset.from = heading ? heading.textContent : '';
+  });
+
+  function clear() {
+    results.textContent = '';
+    results.hidden = true;
+    main.hidden = false;
+    count.textContent = '';
+  }
 
   function run() {
     var term = q.value.trim().toLowerCase();
-    if (!term) {
-      cards.forEach(function (c) { c.hidden = false; });
-      groups.forEach(function (g) { g.hidden = false; });
-      count.textContent = '';
-      return;
-    }
+    if (!term) { clear(); return; }
+
+    var frag = document.createDocumentFragment();
     var hits = 0;
     cards.forEach(function (c) {
-      var match = c.dataset.hay.indexOf(term) !== -1;
-      c.hidden = !match;
-      if (match) hits++;
+      if (c.dataset.hay.indexOf(term) === -1) return;
+      hits++;
+      var copy = c.cloneNode(true);
+      if (c.dataset.from) {
+        var label = document.createElement('span');
+        label.className = 'from';
+        label.textContent = c.dataset.from;
+        copy.appendChild(label);
+      }
+      frag.appendChild(copy);
     });
-    groups.forEach(function (g) {
-      g.hidden = g.querySelectorAll('.card:not([hidden])').length === 0;
-    });
+
+    results.textContent = '';
+    results.appendChild(frag);
+    results.hidden = hits === 0;
+    main.hidden = true;
+
     count.textContent = hits === 0
-      ? 'No links match “' + q.value.trim() + '”. Try a shorter word.'
+      ? 'No links match \u201c' + q.value.trim() + '\u201d. Try a shorter word.'
       : hits + (hits === 1 ? ' link' : ' links') + ' match.';
   }
 
   q.addEventListener('input', run);
+  q.addEventListener('search', run);
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f6a3577e5d8a4bf1aae63923db978484"}'></script><!-- End Cloudflare Web Analytics -->
